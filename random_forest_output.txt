@@ -1,0 +1,48 @@
+Random Forest Model Output
+==========================
+Accuracy: 97.62%
+Test samples: 42
+
+Index	Actual	Predicted
+0	Fungal infection	Fungal infection
+1	Allergy	Allergy
+2	GERD	GERD
+3	Chronic cholestasis	Chronic cholestasis
+4	Drug Reaction	Drug Reaction
+5	Peptic ulcer diseae	Peptic ulcer diseae
+6	AIDS	AIDS
+7	Diabetes 	Diabetes 
+8	Gastroenteritis	Gastroenteritis
+9	Bronchial Asthma	Bronchial Asthma
+10	Hypertension 	Hypertension 
+11	Migraine	Migraine
+12	Cervical spondylosis	Cervical spondylosis
+13	Paralysis (brain hemorrhage)	Paralysis (brain hemorrhage)
+14	Jaundice	Jaundice
+15	Malaria	Malaria
+16	Chicken pox	Chicken pox
+17	Dengue	Dengue
+18	Typhoid	Typhoid
+19	hepatitis A	hepatitis A
+20	Hepatitis B	Hepatitis B
+21	Hepatitis C	Hepatitis C
+22	Hepatitis D	Hepatitis D
+23	Hepatitis E	Hepatitis E
+24	Alcoholic hepatitis	Alcoholic hepatitis
+25	Tuberculosis	Tuberculosis
+26	Common Cold	Common Cold
+27	Pneumonia	Pneumonia
+28	Dimorphic hemmorhoids(piles)	Dimorphic hemmorhoids(piles)
+29	Heart attack	Heart attack
+30	Varicose veins	Varicose veins
+31	Hypothyroidism	Hypothyroidism
+32	Hyperthyroidism	Hyperthyroidism
+33	Hypoglycemia	Hypoglycemia
+34	Osteoarthristis	Osteoarthristis
+35	Arthritis	Arthritis
+36	(vertigo) Paroymsal  Positional Vertigo	(vertigo) Paroymsal  Positional Vertigo
+37	Acne	Acne
+38	Urinary tract infection	Urinary tract infection
+39	Psoriasis	Psoriasis
+40	Impetigo	Impetigo
+41	Fungal infection	Impetigo

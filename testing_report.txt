@@ -1,0 +1,122 @@
+======================================================================
+    DISEASE PREDICTION MODEL - TESTING REPORT
+======================================================================
+
+Model: Random Forest Classifier (100 trees)
+Training Samples: 4920
+Testing Samples: 42
+Total Features (Symptoms): 132
+Total Diseases: 41
+
+----------------------------------------------------------------------
+  OVERALL ACCURACY: 97.62%
+----------------------------------------------------------------------
+
+CLASSIFICATION REPORT:
+----------------------------------------------------------------------
+                                         precision    recall  f1-score   support
+
+(vertigo) Paroymsal  Positional Vertigo       1.00      1.00      1.00         1
+                                   AIDS       1.00      1.00      1.00         1
+                                   Acne       1.00      1.00      1.00         1
+                    Alcoholic hepatitis       1.00      1.00      1.00         1
+                                Allergy       1.00      1.00      1.00         1
+                              Arthritis       1.00      1.00      1.00         1
+                       Bronchial Asthma       1.00      1.00      1.00         1
+                   Cervical spondylosis       1.00      1.00      1.00         1
+                            Chicken pox       1.00      1.00      1.00         1
+                    Chronic cholestasis       1.00      1.00      1.00         1
+                            Common Cold       1.00      1.00      1.00         1
+                                 Dengue       1.00      1.00      1.00         1
+                              Diabetes        1.00      1.00      1.00         1
+           Dimorphic hemmorhoids(piles)       1.00      1.00      1.00         1
+                          Drug Reaction       1.00      1.00      1.00         1
+                       Fungal infection       1.00      0.50      0.67         2
+                                   GERD       1.00      1.00      1.00         1
+                        Gastroenteritis       1.00      1.00      1.00         1
+                           Heart attack       1.00      1.00      1.00         1
+                            Hepatitis B       1.00      1.00      1.00         1
+                            Hepatitis C       1.00      1.00      1.00         1
+                            Hepatitis D       1.00      1.00      1.00         1
+                            Hepatitis E       1.00      1.00      1.00         1
+                          Hypertension        1.00      1.00      1.00         1
+                        Hyperthyroidism       1.00      1.00      1.00         1
+                           Hypoglycemia       1.00      1.00      1.00         1
+                         Hypothyroidism       1.00      1.00      1.00         1
+                               Impetigo       0.50      1.00      0.67         1
+                               Jaundice       1.00      1.00      1.00         1
+                                Malaria       1.00      1.00      1.00         1
+                               Migraine       1.00      1.00      1.00         1
+                        Osteoarthristis       1.00      1.00      1.00         1
+           Paralysis (brain hemorrhage)       1.00      1.00      1.00         1
+                    Peptic ulcer diseae       1.00      1.00      1.00         1
+                              Pneumonia       1.00      1.00      1.00         1
+                              Psoriasis       1.00      1.00      1.00         1
+                           Tuberculosis       1.00      1.00      1.00         1
+                                Typhoid       1.00      1.00      1.00         1
+                Urinary tract infection       1.00      1.00      1.00         1
+                         Varicose veins       1.00      1.00      1.00         1
+                            hepatitis A       1.00      1.00      1.00         1
+
+                               accuracy                           0.98        42
+                              macro avg       0.99      0.99      0.98        42
+                           weighted avg       0.99      0.98      0.98        42
+
+----------------------------------------------------------------------
+PER-DISEASE DETAILED RESULTS:
+----------------------------------------------------------------------
+
+Disease                                       Actual     Predicted       Confidence   Status
+-----------------------------------------------------------------------------------------------
+Fungal infection                              Fungal infection Fungal infection  100.0%      CORRECT
+Allergy                                       Allergy    Allergy          100.0%      CORRECT
+GERD                                          GERD       GERD             100.0%      CORRECT
+Chronic cholestasis                           Chronic cholestasis Chronic cholestasis  100.0%      CORRECT
+Drug Reaction                                 Drug Reaction Drug Reaction    100.0%      CORRECT
+Peptic ulcer diseae                           Peptic ulcer diseae Peptic ulcer diseae  100.0%      CORRECT
+AIDS                                          AIDS       AIDS             100.0%      CORRECT
+Diabetes                                      Diabetes   Diabetes         100.0%      CORRECT
+Gastroenteritis                               Gastroenteritis Gastroenteritis  100.0%      CORRECT
+Bronchial Asthma                              Bronchial Asthma Bronchial Asthma  100.0%      CORRECT
+Hypertension                                  Hypertension  Hypertension     100.0%      CORRECT
+Migraine                                      Migraine   Migraine         100.0%      CORRECT
+Cervical spondylosis                          Cervical spondylosis Cervical spondylosis  100.0%      CORRECT
+Paralysis (brain hemorrhage)                  Paralysis (brain hemorrhage) Paralysis (brain hemorrhage)  100.0%      CORRECT
+Jaundice                                      Jaundice   Jaundice         100.0%      CORRECT
+Malaria                                       Malaria    Malaria          100.0%      CORRECT
+Chicken pox                                   Chicken pox Chicken pox      100.0%      CORRECT
+Dengue                                        Dengue     Dengue           100.0%      CORRECT
+Typhoid                                       Typhoid    Typhoid          100.0%      CORRECT
+hepatitis A                                   hepatitis A hepatitis A      100.0%      CORRECT
+Hepatitis B                                   Hepatitis B Hepatitis B      100.0%      CORRECT
+Hepatitis C                                   Hepatitis C Hepatitis C      100.0%      CORRECT
+Hepatitis D                                   Hepatitis D Hepatitis D      100.0%      CORRECT
+Hepatitis E                                   Hepatitis E Hepatitis E      100.0%      CORRECT
+Alcoholic hepatitis                           Alcoholic hepatitis Alcoholic hepatitis  100.0%      CORRECT
+Tuberculosis                                  Tuberculosis Tuberculosis     100.0%      CORRECT
+Common Cold                                   Common Cold Common Cold      100.0%      CORRECT
+Pneumonia                                     Pneumonia  Pneumonia        100.0%      CORRECT
+Dimorphic hemmorhoids(piles)                  Dimorphic hemmorhoids(piles) Dimorphic hemmorhoids(piles)  100.0%      CORRECT
+Heart attack                                  Heart attack Heart attack     100.0%      CORRECT
+Varicose veins                                Varicose veins Varicose veins   100.0%      CORRECT
+Hypothyroidism                                Hypothyroidism Hypothyroidism   100.0%      CORRECT
+Hyperthyroidism                               Hyperthyroidism Hyperthyroidism  100.0%      CORRECT
+Hypoglycemia                                  Hypoglycemia Hypoglycemia     100.0%      CORRECT
+Osteoarthristis                               Osteoarthristis Osteoarthristis  100.0%      CORRECT
+Arthritis                                     Arthritis  Arthritis        100.0%      CORRECT
+(vertigo) Paroymsal  Positional Vertigo       (vertigo) Paroymsal  Positional Vertigo (vertigo) Paroymsal  Positional Vertigo  100.0%      CORRECT
+Acne                                          Acne       Acne             100.0%      CORRECT
+Urinary tract infection                       Urinary tract infection Urinary tract infection  100.0%      CORRECT
+Psoriasis                                     Psoriasis  Psoriasis        100.0%      CORRECT
+Impetigo                                      Impetigo   Impetigo         100.0%      CORRECT
+Fungal infection                              Fungal infection Impetigo          28.0%      WRONG
+
+----------------------------------------------------------------------
+
+MISCLASSIFIED SAMPLES (1):
+----------------------------------------------------------------------
+  Actual: Fungal infection -> Predicted: Impetigo (Confidence: 28.0%)
+
+======================================================================
+  END OF REPORT
+======================================================================

@@ -1,0 +1,192 @@
+======================================================================
+    DISEASE PREDICTION MODEL - MANUAL TESTING REPORT
+======================================================================
+
+Model: Random Forest Classifier (100 trees)
+Date: 22 August 2026
+Tester: Automated Manual Test Script
+Total Test Cases: 5
+
+======================================================================
+
+
+----------------------------------------------------------------------
+TEST CASE 1: Common Cold
+----------------------------------------------------------------------
+
+INPUT SYMPTOMS:
+  1. continuous_sneezing
+  2. chills
+  3. fatigue
+  4. cough
+  5. high_fever
+  6. headache
+  7. runny_nose
+  8. congestion
+
+EXPECTED DISEASE : Common Cold
+PREDICTED DISEASE: Common Cold
+CONFIDENCE       : 23.0%
+RESULT           : ✅ CORRECT
+
+Top 5 Probable Diseases:
+  1. Common Cold        - 23.0%
+  2. Allergy            - 21.0%
+  3. Bronchial Asthma   - 19.0%
+  4. Typhoid            - 11.0%
+  5. Paralysis          -  6.0%
+
+NOTE: Confidence is lower because Common Cold, Allergy, and Bronchial
+      Asthma share many overlapping symptoms (sneezing, cough, chills).
+      Despite this, model correctly identified Common Cold as #1.
+
+
+----------------------------------------------------------------------
+TEST CASE 2: Dengue
+----------------------------------------------------------------------
+
+INPUT SYMPTOMS:
+  1. high_fever
+  2. headache
+  3. joint_pain
+  4. muscle_pain
+  5. skin_rash
+  6. pain_behind_the_eyes
+  7. nausea
+  8. vomiting
+  9. fatigue
+
+EXPECTED DISEASE : Dengue
+PREDICTED DISEASE: Dengue
+CONFIDENCE       : 53.0%
+RESULT           : ✅ CORRECT
+
+Top 5 Probable Diseases:
+  1. Dengue             - 53.0%
+  2. Malaria            - 21.0%
+  3. Hepatitis D        -  6.0%
+  4. Acne               -  4.0%
+  5. Impetigo           -  3.0%
+
+NOTE: Dengue and Malaria share symptoms like high fever, headache, and
+      muscle pain, which is why Malaria appears at 21%. But the key
+      differentiator (pain_behind_the_eyes, skin_rash) helped model
+      correctly pick Dengue.
+
+
+----------------------------------------------------------------------
+TEST CASE 3: Jaundice
+----------------------------------------------------------------------
+
+INPUT SYMPTOMS:
+  1. vomiting
+  2. yellowish_skin
+  3. dark_urine
+  4. fatigue
+  5. weight_loss
+  6. abdominal_pain
+  7. yellowing_of_eyes
+  8. high_fever
+
+EXPECTED DISEASE : Jaundice
+PREDICTED DISEASE: Jaundice
+CONFIDENCE       : 60.0%
+RESULT           : ✅ CORRECT
+
+Top 5 Probable Diseases:
+  1. Jaundice           - 60.0%
+  2. Hepatitis D        - 30.0%
+  3. Chronic cholestasis-  4.0%
+  4. Hepatitis E        -  3.0%
+  5. Tuberculosis       -  2.0%
+
+NOTE: Jaundice and Hepatitis D both involve yellowish skin and dark
+      urine. Model correctly prioritized Jaundice at 60% over
+      Hepatitis D at 30%.
+
+
+----------------------------------------------------------------------
+TEST CASE 4: Diabetes
+----------------------------------------------------------------------
+
+INPUT SYMPTOMS:
+  1. fatigue
+  2. weight_loss
+  3. restlessness
+  4. lethargy
+  5. irregular_sugar_level
+  6. blurred_and_distorted_vision
+  7. obesity
+  8. excessive_hunger
+  9. increased_appetite
+  10. polyuria
+
+EXPECTED DISEASE : Diabetes
+PREDICTED DISEASE: Diabetes
+CONFIDENCE       : 100.0%
+RESULT           : ✅ CORRECT
+
+Top 5 Probable Diseases:
+  1. Diabetes           - 100.0%
+
+NOTE: Model is 100% confident! Diabetes has very unique symptoms like
+      irregular_sugar_level, polyuria, excessive_hunger, and obesity
+      that don't overlap with other diseases.
+
+
+----------------------------------------------------------------------
+TEST CASE 5: Malaria
+----------------------------------------------------------------------
+
+INPUT SYMPTOMS:
+  1. chills
+  2. vomiting
+  3. high_fever
+  4. sweating
+  5. headache
+  6. nausea
+  7. muscle_pain
+
+EXPECTED DISEASE : Malaria
+PREDICTED DISEASE: Malaria
+CONFIDENCE       : 100.0%
+RESULT           : ✅ CORRECT
+
+Top 5 Probable Diseases:
+  1. Malaria            - 100.0%
+
+NOTE: Model is 100% confident! The combination of chills + sweating +
+      high_fever is a classic Malaria pattern that the model has
+      learned very well.
+
+
+======================================================================
+                        SUMMARY
+======================================================================
+
+Total Tests  : 5
+Passed       : 5 / 5 (100%)
+Failed       : 0 / 5 (0%)
+
+Disease              | Result   | Confidence
+---------------------|----------|------------
+Common Cold          | CORRECT  | 23.0%
+Dengue               | CORRECT  | 53.0%
+Jaundice             | CORRECT  | 60.0%
+Diabetes             | CORRECT  | 100.0%
+Malaria              | CORRECT  | 100.0%
+
+AVERAGE CONFIDENCE: 67.2%
+
+OBSERVATIONS:
+  - All 5 test cases predicted CORRECTLY.
+  - Diseases with unique symptoms (Diabetes, Malaria) get 100%
+    confidence.
+  - Diseases with overlapping symptoms (Common Cold, Dengue) get
+    lower confidence but are still correctly predicted as #1.
+  - The model handles symptom overlap well by using probability
+    distribution across similar diseases.
+
+======================================================================
+                      END OF REPORT
+======================================================================
